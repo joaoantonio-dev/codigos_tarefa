@@ -1,0 +1,35 @@
+1-cd Documents
+mkdir Programacao  Programacao/Banco_de_dados Programacao/Banco_de_dados/MySql Programacao/Banco_de_dados/Oracle Programacao/Banco_de_dados/PostgreSQL Programacao/Banco_de_dados/SQLserver Programacao/Linguagem Programacao/Linguagem/Java Programacao/Linguagem/JavaScript Programacao/Linguagem/PHP Programacao/Linguagem/React
+
+2-touch Programacao/Banco_de_dados/MySql/Arquivo2.docx Programacao/Linguagem/PHP/Arquivo4.jpg Programacao/Linguagem/Arquivo6.bat Programacao/Linguagem/React/Arquivo8.php
+
+3-cp Programacao/Linguagem/Java/Arquivo1.txt Programacao/Banco_de_dados/MySql/Arquivo2.docx Programacao/Banco_de_dados/Oracle/Arquivo3.xlsx Programacao/Linguagem/PHP/
+
+4-mkdir Programacao/Linguagem/Java/{Projeto1,Projeto2,Projeto3}
+
+5-cd Programacao
+cp -r Linguagem Programacao
+
+6-mv Arquivo8.php Arquivo8.html
+
+7-tree
+
+8-mv Programacao/Banco_de_dados/SQLserver/Arquivo7.exe Programacao/Linguagem/Java/
+
+9-tree Programacao > estrutura.txt
+
+10-cat > Programacao/Banco_de_dados/Oracle/seunome.txt
+Faculdade Uniesp
+CC
+Topicos essenciais para a programação
+Joao Antonio Costa Rodrigues
+
+11-mv Programacao/Linguagem/Java/Projeto1 Programacao/Linguagem/Java/Cliente1
+  mv Programacao/Linguagem/Java/Projeto2 Programacao/Linguagem/Java/Cliente2
+  mv Programacao/Linguagem/Java/Projeto3 Programacao/Linguagem/Java/Cliente3
+
+12-rm -r Programacao/Linguagem/
+
+13-cat Programacao/Banco_de_dados/Oracle/seunome.txt 
+
+14-cd --help >> Programacao/Banco_de_dados/MySql/ajuda.txt cp --help >> Programacao/Banco_de_dados/MySql/ajuda.txt ls --help >>  Programacao/Banco_de_dados/MySql/ajuda.txt
