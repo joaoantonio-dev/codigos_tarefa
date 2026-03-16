@@ -1,0 +1,19 @@
+public class Main {
+    public static void main(String[]args) {
+        Scanner sc = new Scanner(System.in);
+        Scanner ler = new Scanner(System.in);
+        Funcionario func = new Funcionario();
+
+        System.out.print("Digite o valor da hora: ");
+        func.setValorhora(ler.nextDouble());
+
+        System.out.print("Digite a quantidade de horas: ");
+        func.setHorastrabalhadas(ler.nextInt());
+
+        func.calcularSalario();
+
+        System.out.println("O salário calculado é: R$ " + func.getSalario());
+
+        ler.close();
+    }
+}
